@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+<suite name="EmployeeRestAPISuite">
+
+```
+<listeners>
+    <listener class-name="utilities.Listeners"/>
+</listeners>
+
+<test name="EmployeesRestAPITest">
+    <classes>
+        <class name="testcases.TC_001GetAllEmployees"/>
+        <class name="testcases.TC_002GETSingleEmployee"/>
+        <class name="testcases.TC_003POSTEmployee"/>
+        <class name="testcases.TC_004PUTEmployee"/>
+        <class name="testcases.TC_005DELETEEmployee"/>
+    </classes>
+</test>
+```
+
+</suite>
+
+
